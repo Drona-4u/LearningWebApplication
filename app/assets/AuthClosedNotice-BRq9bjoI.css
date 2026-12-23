@@ -1,0 +1,1 @@
+@layer utilities{.auth-closed-notice-icon{height:calc(var(--spacing) * 10);width:calc(var(--spacing) * 10);color:var(--color-error)}}

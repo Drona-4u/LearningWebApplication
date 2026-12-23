@@ -1,0 +1,2 @@
+var e=e=>`₹${e.toLocaleString(`en-IN`)}`,t=/^-?\d+(\.\d{1,2})?$/,n=e=>{let n=typeof e==`string`?e.trim():``;if(!t.test(n))throw Error(`Invalid monetary amount from the payments service: ${JSON.stringify(e)}`);let r=n.startsWith(`-`),[i,a=``]=n.replace(`-`,``).split(`.`),o=Number(i)*100+Number(a.padEnd(2,`0`));return r?-o:o},r=e=>`₹${(e/100).toLocaleString(`en-IN`,{minimumFractionDigits:2,maximumFractionDigits:2})}`;export{r as n,n as r,e as t};
+//# sourceMappingURL=pricing-nUJa-Via.js.map

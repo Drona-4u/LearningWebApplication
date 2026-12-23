@@ -1,0 +1,2 @@
+import{Qn as e,rr as t}from"./index-DSGT3Yeq.js";var n=t(e(),1),r=0,i=()=>0,a=()=>(r===0&&(r=Date.now()),r),o=(e=1e3)=>{let t=n.useMemo(()=>t=>{let n=setInterval(()=>{r=Date.now(),t()},e);return()=>clearInterval(n)},[e]);return n.useSyncExternalStore(t,a,i)};export{o as t};
+//# sourceMappingURL=useTickingTime-BwRlXxK6.js.map

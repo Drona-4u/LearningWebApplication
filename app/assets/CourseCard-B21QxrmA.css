@@ -1,0 +1,1 @@
+@layer utilities{.course-card-link{display:block}.course-card-link:focus{outline-style:none}.course-card-icon{height:calc(var(--spacing) * 3.5);width:calc(var(--spacing) * 3.5)}}

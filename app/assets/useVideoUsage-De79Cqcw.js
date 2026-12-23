@@ -1,0 +1,2 @@
+import{P as e,Qn as t,rr as n}from"./index-DSGT3Yeq.js";import{b as r}from"./selectors-D--qpHSn.js";var i=n(t(),1),a=()=>{let{data:t}=e();return i.useMemo(()=>t?r(t):null,[t])};export{a as t};
+//# sourceMappingURL=useVideoUsage-De79Cqcw.js.map

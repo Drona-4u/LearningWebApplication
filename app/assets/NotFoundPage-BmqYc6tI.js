@@ -1,0 +1,2 @@
+import{Jn as e,n as t,r as n,s as r,t as i}from"./index-DSGT3Yeq.js";var a=`Page not found`,o=e(),s=()=>o.jsxs(r,{children:[o.jsx(i,{title:a,noIndex:!0}),o.jsx(t,{}),o.jsx(n,{})]});export{s as default};
+//# sourceMappingURL=NotFoundPage-BmqYc6tI.js.map

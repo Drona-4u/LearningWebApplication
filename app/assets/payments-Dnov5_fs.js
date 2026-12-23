@@ -1,0 +1,2 @@
+var e=``.replace(/\/$/,``),t=(t=>e?e.startsWith(`/`)?t?`${t}${e}`:``:e:``)(typeof window>`u`?null:window.location.origin),n=e=>{if(!t)throw Error(`VITE_PAYMENTS_URL is not set, so the payments service cannot be reached`);return`${t}${e}`};export{n,t};
+//# sourceMappingURL=payments-Dnov5_fs.js.map

@@ -1,0 +1,2 @@
+import{Jn as e,Yn as t,t as n,wt as r}from"./index-DSGT3Yeq.js";import{t as i}from"./SetPasswordForm-B4aIA5ey.js";import{t as a}from"./AuthShell-BrtbTXyl.js";var o=`Set your password`,s=`Choose a password to finish setting up your account.`,c=e(),l=()=>{let e=r(),[l]=t();return c.jsxs(c.Fragment,{children:[c.jsx(n,{title:o,noIndex:!0}),c.jsx(a,{brand:e,title:o,subtitle:s,children:c.jsx(i,{token:l.get(`token`)??void 0})})]})};export{l as default};
+//# sourceMappingURL=SetPasswordPage-j7Xhd-S9.js.map

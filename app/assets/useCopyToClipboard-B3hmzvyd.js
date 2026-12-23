@@ -1,0 +1,2 @@
+import{Qn as e,rr as t}from"./index-DSGT3Yeq.js";var n=t(e(),1),r=1600,i=()=>{let[e,t]=n.useState(!1),i=n.useRef(void 0);return n.useEffect(()=>()=>window.clearTimeout(i.current),[]),{copied:e,copy:n.useCallback(async e=>{try{await navigator.clipboard.writeText(e),t(!0),window.clearTimeout(i.current),i.current=window.setTimeout(()=>t(!1),r)}catch{t(!1)}},[])}};export{i as t};
+//# sourceMappingURL=useCopyToClipboard-B3hmzvyd.js.map

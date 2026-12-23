@@ -1,0 +1,2 @@
+import{h as e}from"./index-DSGT3Yeq.js";var t=``.replace(/\/$/,``);async function n(){if(!t)return[];try{let n=await fetch(`${t}/courses`);return n.ok?((await n.json()).data??[]).map(e):[]}catch{return[]}}async function r(n){if(!t)return null;try{let r=await fetch(`${t}/courses/${encodeURIComponent(n)}`);if(!r.ok)return null;let i=await r.json();return i.data?e(i.data):null}catch{return null}}export{r as n,n as t};
+//# sourceMappingURL=courses.fetch-GzxOviH_.js.map

@@ -1,0 +1,2 @@
+import{Jn as e,Xn as t,t as n}from"./index-DSGT3Yeq.js";import{t as r}from"./PaymentResult-DakAgw-Q.js";var i=`Payment status`,a=e(),o=()=>{let{publicId:e=``}=t();return a.jsxs(a.Fragment,{children:[a.jsx(n,{title:i,noIndex:!0}),a.jsx(r,{publicId:e})]})};export{o as default};
+//# sourceMappingURL=PaymentStatusPage-Dte2NGDS.js.map

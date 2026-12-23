@@ -1,0 +1,2 @@
+import{Qn as e,rr as t}from"./index-DSGT3Yeq.js";var n=t(e(),1),r=()=>!1,i=e=>{let t=n.useCallback(t=>{if(typeof window.matchMedia!=`function`)return()=>{};let n=window.matchMedia(e);return n.addEventListener(`change`,t),()=>n.removeEventListener(`change`,t)},[e]),i=n.useCallback(()=>typeof window.matchMedia==`function`&&window.matchMedia(e).matches,[e]);return n.useSyncExternalStore(t,i,r)};export{i as t};
+//# sourceMappingURL=useMediaQuery-DqXLLBwF.js.map

@@ -1,0 +1,2 @@
+import{Jn as e,t}from"./index-DSGT3Yeq.js";import{t as n}from"./DashboardView-BlZefxup.js";var r=`Catalog`,i=e(),a=()=>i.jsxs(i.Fragment,{children:[i.jsx(t,{title:r,noIndex:!0}),i.jsx(`div`,{className:`app-container`,children:i.jsx(n,{contentType:`course`})})]});export{a as default};
+//# sourceMappingURL=CatalogPage-B-3URAop.js.map

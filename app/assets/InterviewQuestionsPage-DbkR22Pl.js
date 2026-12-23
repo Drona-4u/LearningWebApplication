@@ -1,0 +1,2 @@
+import{Jn as e,t}from"./index-DSGT3Yeq.js";import{t as n}from"./DashboardView-BlZefxup.js";var r=`Interview Questions`,i=e(),a=()=>i.jsxs(i.Fragment,{children:[i.jsx(t,{title:r,noIndex:!0}),i.jsx(`div`,{className:`app-container`,children:i.jsx(n,{contentType:`interview`})})]});export{a as default};
+//# sourceMappingURL=InterviewQuestionsPage-DbkR22Pl.js.map

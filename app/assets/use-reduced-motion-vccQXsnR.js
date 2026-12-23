@@ -1,0 +1,2 @@
+import{c as e,l as t,s as n}from"./proxy-BLUl6mLK.js";import{Qn as r,rr as i}from"./index-DSGT3Yeq.js";var a=i(r(),1);function o(){!e.current&&n();let[r]=a.useState(t.current);return r}export{o as t};
+//# sourceMappingURL=use-reduced-motion-vccQXsnR.js.map

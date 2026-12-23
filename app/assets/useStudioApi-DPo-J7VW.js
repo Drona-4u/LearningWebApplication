@@ -1,0 +1,2 @@
+import{Bt as e,Qn as t,Vt as n,Wt as r,Xt as i,bn as a,ct as o,in as s,nn as c,on as l,rr as u,xn as d}from"./index-DSGT3Yeq.js";var f=u(t(),1),p=()=>{let t=d(),u=a(e=>e.auth.user?.id);return f.useMemo(()=>o({isCurrent:()=>t.getState().auth.user?.id===u,accessToken:()=>t.getState().auth.accessToken,refresh:async n=>{let i=await e(n);return t.getState().auth.user?.id===u?(i&&t.dispatch(r({accessToken:i,refreshToken:l()})),i):null},end:()=>{i(s()),c(),t.dispatch(n())}}),[t,u])};export{p as t};
+//# sourceMappingURL=useStudioApi-DPo-J7VW.js.map
